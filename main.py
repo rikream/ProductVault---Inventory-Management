@@ -32,4 +32,7 @@ def get_product_by_id(product_id: int):
 def create_product(product: Product):
     products.append(product)
     return {"message": "Product created successfully", "product": product}
+
+
+
     
